@@ -1,0 +1,60 @@
+# MockMate - .gitignore
+
+# 配置文件（含 API Key，绝对不能提交）
+config.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+build_env/
+*.egg
+*.so
+*.pyd
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 前端
+frontend/dist/
+frontend/node_modules/
+frontend/vite.config.ts.timestamp-*
+
+# 数据（成本记录、嵌入向量缓存、面试记录）
+data/cost_records.json
+data/embeddings.json
+data/interviews/
+
+# 日志与临时文件
+*.log
+exe_error.txt
+exe_output.txt
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PyInstaller 产物
+*.exe
+
+# 测试
+.pytest_cache/
+htmlcov/
+.coverage
+
+# 临时测试脚本（根目录）
+/test_modules.py
+/test_skip.py

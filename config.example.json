@@ -1,0 +1,25 @@
+{
+  "knowledge_base_path": "/path/to/your/knowledge-base",
+  "interviews_path": "/path/to/your/interviews",
+  "providers": [
+    {
+      "id": "default",
+      "name": "DeepSeek",
+      "api_key": "",
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "enabled": true
+    }
+  ],
+  "active_provider_id": "default",
+  "rag_mode": "tfidf",
+  "embedding_api": {
+    "url": "",
+    "api_key": "",
+    "model": ""
+  },
+  "max_follow_ups": 2,
+  "context_window": 3,
+  "top_k": 5,
+  "theme": "light"
+}
